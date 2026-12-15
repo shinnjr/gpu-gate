@@ -468,7 +468,7 @@ describe("gpu-gate single-lane priority gatekeeper", () => {
 
   it("repo hygiene: contains zero em/en-dashes, home paths, or secrets", () => {
     const secretRe =
-      /(?:\/Users\/[A-Za-z0-9._-]+|\b100\.(?:6[4-9]|[7-9]\d|1[01]\d|12[0-7])\.\d+\.\d+\b|\b(?:sk_live|sk_test|gho_|ghp_|xoxb-|AKIA)[A-Za-z0-9_-]{8,}\b)/;
+      /(?:\x2fUsers\x2f[A-Za-z0-9._-]+|\b100\.(?:6[4-9]|[7-9]\d|1[01]\d|12[0-7])\.\d+\.\d+\b|\b(?:sk_live|sk_test|gho_|ghp_|xoxb-|AKIA)[A-Za-z0-9_-]{8,}\b)/;
     for (const file of walkRepo(ROOT)) {
       const text = fs.readFileSync(file, "utf8");
       assert.ok(!text.includes("\u2014") && !text.includes("\u2013"), `Banned dash in ${file}`);

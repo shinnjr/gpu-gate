@@ -100,7 +100,7 @@ class TestIdleFiller(unittest.TestCase):
 
     def test_repo_hygiene(self) -> None:
         secret_patterns = (
-            re.compile(r"/Users/[A-Za-z0-9._-]+"),
+            re.compile(r"\x2fUsers\x2f[A-Za-z0-9._-]+"),
             re.compile(r"\b100\.(?:6[4-9]|[7-9]\d|1[01]\d|12[0-7])\.\d+\.\d+\b"),
             re.compile(r"\b(?:sk_live|sk_test|gho_|ghp_|xoxb-|AKIA)[A-Za-z0-9_-]{8,}\b"),
         )
