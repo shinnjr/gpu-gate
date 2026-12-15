@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "description": "Single-lane HTTP priority gatekeeper for Apple Silicon and local OpenAI-compatible LLM servers",
   "type": "module",
-  "license": "MIT",
+  "license": "UNLICENSED",
   "main": "./src/gpu-gate.mjs",
   "bin": {
     "gpu-gate": "./bin/gpu-gate.mjs"
