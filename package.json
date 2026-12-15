@@ -1,0 +1,25 @@
+{
+  "name": "gpu-gate",
+  "version": "1.0.0",
+  "description": "Single-lane HTTP priority gatekeeper for Apple Silicon and local OpenAI-compatible LLM servers",
+  "type": "module",
+  "license": "MIT",
+  "main": "./src/gpu-gate.mjs",
+  "bin": {
+    "gpu-gate": "./bin/gpu-gate.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node ./bin/gpu-gate.mjs",
+    "test": "node --test tests/*.test.mjs"
+  },
+  "keywords": [
+    "apple-silicon",
+    "llm-proxy",
+    "priority-queue",
+    "openai-compatible",
+    "mlx"
+  ]
+}
